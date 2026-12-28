@@ -1,0 +1,20 @@
+name: Development issue
+description: Task・Bug・Feature共通の開発Issueを作成する
+body:
+  - type: textarea
+    id: issue_body
+    attributes:
+      label: 内容
+      value: |
+        # 概要
+
+        # 目的・背景
+
+        # 作業内容
+        -
+
+        # 完了条件
+        - [ ]
+
+        # 成果物
+        -
