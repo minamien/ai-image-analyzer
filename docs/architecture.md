@@ -145,6 +145,8 @@
 │   └── requirements.md
 ├── .env.example
 ├── .gitignore
+├── .nvmrc
+├── .python-version
 └── README.md
 ```
 
