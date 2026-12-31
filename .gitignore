@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build and test artifacts
+dist/
+coverage/
+htmlcov/
+.coverage
+.vite/
+
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
